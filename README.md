@@ -17,6 +17,7 @@
 | [0136-single-number](https://github.com/hs12214/Leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/hs12214/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/hs12214/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0169-majority-element](https://github.com/hs12214/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/hs12214/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/hs12214/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0275-h-index-ii](https://github.com/hs12214/Leetcode/tree/master/0275-h-index-ii) |
@@ -136,6 +137,7 @@
 | [0141-linked-list-cycle](https://github.com/hs12214/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/hs12214/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/hs12214/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/hs12214/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/hs12214/Leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/hs12214/Leetcode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/hs12214/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -154,6 +156,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/hs12214/Leetcode/tree/master/0169-majority-element) |
 | [1399-count-largest-group](https://github.com/hs12214/Leetcode/tree/master/1399-count-largest-group) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/hs12214/Leetcode/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [3663-find-the-least-frequent-digit](https://github.com/hs12214/Leetcode/tree/master/3663-find-the-least-frequent-digit) |
@@ -163,6 +166,7 @@
 | [0015-3sum](https://github.com/hs12214/Leetcode/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/hs12214/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/hs12214/Leetcode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/hs12214/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/hs12214/Leetcode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/hs12214/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0475-heaters](https://github.com/hs12214/Leetcode/tree/master/0475-heaters) |
@@ -308,6 +312,7 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/hs12214/Leetcode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/hs12214/Leetcode/tree/master/0169-majority-element) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/hs12214/Leetcode/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Merge Sort
 |  |
@@ -405,4 +410,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/hs12214/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/hs12214/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
