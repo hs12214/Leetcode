@@ -34,6 +34,7 @@
 | [0733-flood-fill](https://github.com/hs12214/Leetcode/tree/master/0733-flood-fill) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/hs12214/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0792-number-of-matching-subsequences](https://github.com/hs12214/Leetcode/tree/master/0792-number-of-matching-subsequences) |
+| [0860-lemonade-change](https://github.com/hs12214/Leetcode/tree/master/0860-lemonade-change) |
 | [0888-fair-candy-swap](https://github.com/hs12214/Leetcode/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/hs12214/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/hs12214/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -407,6 +408,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/hs12214/Leetcode/tree/master/0011-container-with-most-water) |
+| [0860-lemonade-change](https://github.com/hs12214/Leetcode/tree/master/0860-lemonade-change) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/hs12214/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Data Stream
 |  |
